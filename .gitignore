@@ -1,0 +1,26 @@
+# Carpetas de compilación y temporales
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+artifacts/
+
+# Visual Studio y editores
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Resultados de pruebas y logs
+TestResults/
+*.log
+*.binlog
+
+# Paquetes NuGet y variables de entorno
+*.nupkg
+*.snupkg
+.env
+.env.*

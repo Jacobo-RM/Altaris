@@ -1,0 +1,124 @@
+[
+  {
+    "id": 1,
+    "nombre": "Cuenta principal",
+    "icono": "banco",
+    "pagos": [
+      {
+        "id": 2,
+        "nombre": "Préstamo coche",
+        "icono": null,
+        "notas": "72 cuotas",
+        "diaCobro": 15,
+        "fechaInicio": "2024-06-15",
+        "fechaFin": "2030-06-15",
+        "activo": true,
+        "categoriaId": 2,
+        "categoria": { "id": 2, "nombre": "Transporte", "icono": "coche", "color": "#0EA5E9" },
+        "cuentaId": 1,
+        "revisiones": [
+          { "id": 4, "pagoFijoId": 2, "fechaEfecto": "2024-06-15", "importe": 289.90 }
+        ]
+      },
+      {
+        "id": 3,
+        "nombre": "Seguro coche",
+        "icono": null,
+        "notas": "Subió en la renovación de marzo",
+        "diaCobro": 31,
+        "fechaInicio": "2024-06-30",
+        "fechaFin": null,
+        "activo": true,
+        "categoriaId": 4,
+        "categoria": { "id": 4, "nombre": "Seguros", "icono": "escudo", "color": "#10B981" },
+        "cuentaId": 1,
+        "revisiones": [
+          { "id": 5, "pagoFijoId": 3, "fechaEfecto": "2024-06-30", "importe": 42.50 },
+          { "id": 6, "pagoFijoId": 3, "fechaEfecto": "2026-03-31", "importe": 47.80 }
+        ]
+      },
+      {
+        "id": 6,
+        "nombre": "Gimnasio",
+        "icono": "pesa",
+        "notas": "Dado de baja",
+        "diaCobro": 3,
+        "fechaInicio": "2024-01-03",
+        "fechaFin": "2025-12-03",
+        "activo": false,
+        "categoriaId": 5,
+        "categoria": { "id": 5, "nombre": "Otros", "icono": "etiqueta", "color": "#6B7280" },
+        "cuentaId": 1,
+        "revisiones": [
+          { "id": 11, "pagoFijoId": 6, "fechaEfecto": "2024-01-03", "importe": 29.90 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "nombre": "Cuenta compartida",
+    "icono": "banco",
+    "pagos": [
+      {
+        "id": 1,
+        "nombre": "Hipoteca",
+        "icono": null,
+        "notas": "Variable, se revisa cada enero",
+        "diaCobro": 1,
+        "fechaInicio": "2020-01-01",
+        "fechaFin": "2045-01-01",
+        "activo": true,
+        "categoriaId": 1,
+        "categoria": { "id": 1, "nombre": "Hogar", "icono": "casa", "color": "#4F46E5" },
+        "cuentaId": 2,
+        "revisiones": [
+          { "id": 1, "pagoFijoId": 1, "fechaEfecto": "2020-01-01", "importe": 650.00 },
+          { "id": 2, "pagoFijoId": 1, "fechaEfecto": "2024-01-01", "importe": 684.10 },
+          { "id": 3, "pagoFijoId": 1, "fechaEfecto": "2026-01-01", "importe": 702.35 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "nombre": "Tarjeta de crédito",
+    "icono": "tarjeta",
+    "pagos": [
+      {
+        "id": 4,
+        "nombre": "Netflix",
+        "icono": "netflix",
+        "notas": null,
+        "diaCobro": 5,
+        "fechaInicio": "2023-03-05",
+        "fechaFin": null,
+        "activo": true,
+        "categoriaId": 3,
+        "categoria": { "id": 3, "nombre": "Suscripciones", "icono": "play", "color": "#EC4899" },
+        "cuentaId": 3,
+        "revisiones": [
+          { "id": 7, "pagoFijoId": 4, "fechaEfecto": "2023-03-05", "importe": 8.99 },
+          { "id": 8, "pagoFijoId": 4, "fechaEfecto": "2025-01-05", "importe": 9.99 }
+        ]
+      },
+      {
+        "id": 5,
+        "nombre": "Spotify",
+        "icono": "spotify",
+        "notas": null,
+        "diaCobro": 12,
+        "fechaInicio": "2022-09-12",
+        "fechaFin": null,
+        "activo": true,
+        "categoriaId": 3,
+        "categoria": { "id": 3, "nombre": "Suscripciones", "icono": "play", "color": "#EC4899" },
+        "cuentaId": 3,
+        "revisiones": [
+          { "id": 9, "pagoFijoId": 5, "fechaEfecto": "2022-09-12", "importe": 10.99 },
+          { "id": 10, "pagoFijoId": 5, "fechaEfecto": "2025-06-12", "importe": 11.99 }
+        ]
+      }
+    ]
+  }
+]

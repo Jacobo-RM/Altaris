@@ -1,0 +1,6 @@
+@AltarisBack_HostAddress = http://localhost:5107
+
+GET {{AltarisBack_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
